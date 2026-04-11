@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>매거진 - 윤문 (潤文)</title>
+    <meta name="description" content="윤문 온라인 매거진. 표지를 선택해 플립북으로 열람합니다.">
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/logo.png">
+</head>
+
+<body class="inner-page">
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.html" class="logo"><span>윤문</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">소개</a></li>
+                <li><a href="process.html">프로세스</a></li>
+                <li><a href="value.html">가치</a></li>
+                <li><a href="target.html">대상</a></li>
+                <li><a href="magazine.html" class="active">매거진</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-main">
+        <section class="section magazine-page-section">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h1 class="section-title">매거진</h1>
+                    <p class="section-desc">매거진 플립북은 정비 중입니다.</p>
+                </div>
+                <div class="magazine-gallery-grid fade-up" role="list">
+                    <button type="button" class="magazine-card-item" role="listitem" data-flip-title="윤문_3월호">
+                        <span class="magazine-card-cover">
+                            <img src="assets/3월호 표지.png" alt="윤문 2026년 3월호 표지" loading="lazy" decoding="async">
+                        </span>
+                        <span class="magazine-card-caption">2026 · 03 / 3월호</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="magazine-viewer-modal" class="magazine-viewer-modal" hidden aria-modal="true" role="dialog"
+        aria-label="매거진 플립북 뷰어">
+        <button type="button" class="magazine-viewer-close" aria-label="닫기">&times;</button>
+        <div class="magazine-viewer-inner">
+            <div class="magazine-viewer-frame-wrap">
+                <iframe id="magazine-viewer-iframe" title="윤문_3월호" seamless="seamless" scrolling="no" frameborder="0"
+                    allowtransparency="true" allowfullscreen="true"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo"><span>윤문 (潤文)</span></div>
+            <p class="copyright">© 2026 Yoonmoon. All rights reserved.<br>Technical Editing & Tech Journalism Club</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
